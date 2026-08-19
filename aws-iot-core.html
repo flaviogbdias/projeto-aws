@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AWS IoT Core — Conectando Dispositivos à Nuvem</title>
+<meta name="author" content="Flavio G Dias">
+<meta name="description" content="Trabalho acadêmico sobre AWS IoT Core — Professor: Allan Vidal — Aluno: Flavio G Dias">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+<header>
+  <nav>
+    <div class="logo"><span class="dot"></span> IoT Core</div>
+    <ul>
+      <li><a href="#como-funciona">Como funciona</a></li>
+      <li><a href="#recursos">Recursos</a></li>
+      <li><a href="#vantagens">Vantagens</a></li>
+      <li><a href="#beneficios">Benefícios</a></li>
+    </ul>
+    <a class="back-btn" href="home.html" aria-label="Voltar para a página inicial">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      Voltar
+    </a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">AWS · INTERNET DAS COISAS</span>
+      <h1>AWS IoT <span>Core</span></h1>
+      <p class="lead">
+        Um serviço da Amazon Web Services voltado para a comunicação entre dispositivos
+        IoT e a nuvem — conectando sensores, máquinas e câmeras para que enviem e
+        recebam dados de forma segura e em tempo real.
+      </p>
+      <div class="badge-row">
+        <span class="badge">IoT</span>
+        <span class="badge">Comunicação em tempo real</span>
+        <span class="badge">Conectividade segura</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Funcionamento</span>
+        <h2>Como funciona</h2>
+        <p>O IoT Core recebe os dados enviados pelos dispositivos e os encaminha para
+          outros serviços da AWS, usando protocolos como o MQTT para uma comunicação eficiente.</p>
+      </div>
+
+      <div class="flow-panel">
+        <div class="flow">
+          <div class="flow-node">
+            <span class="k">01 · ORIGEM</span>
+            <span class="v">Dispositivo</span>
+          </div>
+          <div class="flow-arrow pulse"></div>
+          <div class="flow-node">
+            <span class="k">02 · TRANSPORTE</span>
+            <span class="v">Internet</span>
+          </div>
+          <div class="flow-arrow pulse"></div>
+          <div class="flow-node center">
+            <span class="k">03 · NUVEM</span>
+            <span class="v">AWS IoT Core</span>
+          </div>
+          <div class="flow-arrow pulse"></div>
+          <div class="flow-node">
+            <span class="k">04 · DESTINO</span>
+            <span class="v">Serviços AWS</span>
+          </div>
+        </div>
+        <p class="flow-note">Um sensor de temperatura em uma indústria, por exemplo, envia leituras
+          que podem ser analisadas para identificar alterações ou gerar alertas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="recursos">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Principais recursos</span>
+        <h2>O que o IoT Core oferece</h2>
+        <p>Seis frentes cobrem todo o ciclo de vida da comunicação entre dispositivos e a nuvem.</p>
+      </div>
+      <div class="grid-3">
+        <div class="res-card">
+          <span class="idx">CONEXÃO</span>
+          <h3>Conectar dispositivos</h3>
+          <p>Liga sensores, máquinas e câmeras à nuvem AWS.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">MENSAGENS</span>
+          <h3>Enviar e receber</h3>
+          <p>Troca de mensagens entre dispositivos e serviços.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">GESTÃO</span>
+          <h3>Gerenciar dispositivos</h3>
+          <p>Acompanha e administra a frota conectada.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">SEGURANÇA</span>
+          <h3>Proteger comunicações</h3>
+          <p>Garante que a troca de dados seja segura.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">PROCESSAMENTO</span>
+          <h3>Processar dados</h3>
+          <p>Trata as informações enviadas pelos dispositivos.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">INTEGRAÇÃO</span>
+          <h3>Integrar com a AWS</h3>
+          <p>Conecta os dados a outros serviços da nuvem.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vantagens">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Vantagens</span>
+        <h2>O que o IoT Core ajuda a fazer</h2>
+      </div>
+      <div class="console">
+        <div class="console-header">
+          <div class="traffic"><span></span><span></span><span></span></div>
+          status — dispositivos conectados
+        </div>
+        <ul class="console-list">
+          <li><span class="status"></span> Conectar muitos dispositivos ao mesmo tempo.</li>
+          <li><span class="status"></span> Comunicação em tempo real.</li>
+          <li><span class="status"></span> Integração com outros serviços AWS.</li>
+          <li><span class="status"></span> Recursos de segurança na comunicação.</li>
+          <li><span class="status"></span> Escalabilidade para novos dispositivos.</li>
+          <li><span class="status"></span> Automação de processos.</li>
+          <li><span class="status"></span> Monitoramento remoto dos dispositivos.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="beneficios">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Benefícios para as empresas</span>
+        <h2>Transformar dados em decisões</h2>
+      </div>
+      <div class="benefit-layout">
+        <div class="benefit-text">
+          <p>O IoT Core ajuda a <span class="highlight">transformar dados coletados por dispositivos em informações úteis</span>.</p>
+          <p>Em uma fábrica, por exemplo, sensores acompanham máquinas continuamente. Esses
+            dados ajudam a identificar problemas, acompanhar o funcionamento dos equipamentos
+            e reduzir custos com base em decisões orientadas por dados.</p>
+        </div>
+        <div class="org-diagram">
+          <div class="org-root mono">SENSORES DA FÁBRICA</div>
+          <div class="org-branches">
+            <div class="org-leaf">Temperatura<span class="tag">sensor</span></div>
+            <div class="org-leaf">Vibração<span class="tag">sensor</span></div>
+            <div class="org-leaf">Consumo<span class="tag">sensor</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="mercado">
+    <div class="wrap plain">
+      <div class="section-head">
+        <span class="eyebrow">Aceitação no mercado</span>
+        <h2>Parte do ecossistema AWS</h2>
+      </div>
+      <p>O AWS IoT Core faz parte do ecossistema AWS e é utilizado em projetos de Internet
+        das Coisas em diferentes áreas, como <strong>indústria, agricultura, logística,
+        automação residencial e cidades inteligentes</strong>.</p>
+      <p>Com o crescimento da IoT, serviços de comunicação entre dispositivos e plataformas
+        de nuvem têm ganhado cada vez mais importância no mercado.</p>
+    </div>
+  </section>
+
+  <section class="conclusion">
+    <div class="wrap">
+      <div class="conclusion-panel">
+        <span class="eyebrow" style="justify-content:center;">Conclusão</span>
+        <h2>Conectar, comunicar, transformar.</h2>
+        <p>O AWS IoT Core facilita a comunicação entre dispositivos e a nuvem, permitindo
+          que dados sejam enviados, recebidos e utilizados por aplicações. Sua combinação
+          de conectividade, segurança e escalabilidade transforma dispositivos conectados
+          em fontes de dados que geram soluções inteligentes.</p>
+        <div class="conclusion-tags">
+          <span>Conectar</span>
+          <span>Comunicar</span>
+          <span>Transformar</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  AWS IOT CORE · PAINEL INFORMATIVO
+  <div class="footer-credit">Professor: Allan Vidal &nbsp;·&nbsp; Aluno: Flavio G Dias</div>
+</footer>
+
+</body>
+</html>

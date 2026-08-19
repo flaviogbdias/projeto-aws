@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AWS Systems Manager — Gerenciamento de Recursos na Nuvem</title>
+<meta name="author" content="Flavio G Dias">
+<meta name="description" content="Trabalho acadêmico sobre AWS Systems Manager — Professor: Allan Vidal — Aluno: Flavio G Dias">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+<header>
+  <nav>
+    <div class="logo"><span class="dot"></span> Systems Manager</div>
+    <ul>
+      <li><a href="#como-funciona">Como funciona</a></li>
+      <li><a href="#recursos">Recursos</a></li>
+      <li><a href="#vantagens">Vantagens</a></li>
+      <li><a href="#beneficios">Benefícios</a></li>
+    </ul>
+    <a class="back-btn" href="home.html" aria-label="Voltar para a página inicial">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      Voltar
+    </a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">AWS · GERENCIAMENTO DE RECURSOS</span>
+      <h1>AWS Systems <span>Manager</span></h1>
+      <p class="lead">
+        Uma ferramenta da Amazon Web Services que ajuda as empresas a acompanhar,
+        configurar e administrar servidores, máquinas virtuais e outros recursos
+        na nuvem de forma centralizada.
+      </p>
+      <div class="badge-row">
+        <span class="badge">Automação</span>
+        <span class="badge">Gerenciamento centralizado</span>
+        <span class="badge">Segurança operacional</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Funcionamento</span>
+        <h2>Como funciona</h2>
+        <p>O Systems Manager reúne diversas ferramentas em um único ambiente. A equipe
+          acessa informações dos recursos, verifica configurações e executa comandos sem
+          precisar acessar cada servidor manualmente.</p>
+      </div>
+
+      <div class="flow-panel">
+        <div class="flow">
+          <div class="flow-node">
+            <span class="k">01 · AMBIENTE</span>
+            <span class="v">Servidores</span>
+          </div>
+          <div class="flow-arrow pulse"></div>
+          <div class="flow-node center">
+            <span class="k">02 · CENTRAL</span>
+            <span class="v">Systems Manager</span>
+          </div>
+          <div class="flow-arrow pulse"></div>
+          <div class="flow-node">
+            <span class="k">03 · AÇÃO</span>
+            <span class="v">Comandos e automação</span>
+          </div>
+          <div class="flow-arrow pulse"></div>
+          <div class="flow-node">
+            <span class="k">04 · RESULTADO</span>
+            <span class="v">Infraestrutura organizada</span>
+          </div>
+        </div>
+        <p class="flow-note">Uma empresa com vários servidores pode usar o Systems Manager
+          para verificar o estado das máquinas e aplicar atualizações de forma organizada.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="recursos">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Principais recursos</span>
+        <h2>O painel de ferramentas</h2>
+        <p>Seis módulos cobrem automação, execução remota e visibilidade da infraestrutura.</p>
+      </div>
+      <div class="grid-3">
+        <div class="res-card">
+          <span class="idx">AUTOMATION</span>
+          <h3>Automação</h3>
+          <p>Automatiza tarefas de administração.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">RUN COMMAND</span>
+          <h3>Execução remota</h3>
+          <p>Executa comandos remotamente nos recursos.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">PATCH MANAGER</span>
+          <h3>Gerenciamento de atualizações</h3>
+          <p>Ajuda a aplicar patches e atualizações.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">PARAMETER STORE</span>
+          <h3>Configurações</h3>
+          <p>Armazena informações de configuração.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">SESSION MANAGER</span>
+          <h3>Acesso seguro</h3>
+          <p>Permite acessar servidores com segurança.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">FLEET MANAGER</span>
+          <h3>Visão da frota</h3>
+          <p>Visualiza e administra os servidores.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vantagens">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Vantagens</span>
+        <h2>O que o Systems Manager ajuda a fazer</h2>
+      </div>
+      <div class="console">
+        <div class="console-header">
+          <div class="traffic"><span></span><span></span><span></span></div>
+          status — recursos gerenciados
+        </div>
+        <ul class="console-list">
+          <li><span class="status"></span> Centralização do gerenciamento.</li>
+          <li><span class="status"></span> Automação de tarefas.</li>
+          <li><span class="status"></span> Maior controle sobre os servidores.</li>
+          <li><span class="status"></span> Redução de tarefas manuais.</li>
+          <li><span class="status"></span> Facilidade para realizar atualizações.</li>
+          <li><span class="status"></span> Melhoria na segurança e organização.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="beneficios">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Benefícios para as empresas</span>
+        <h2>Menos cliques, mais controle</h2>
+      </div>
+      <div class="benefit-layout">
+        <div class="benefit-text">
+          <p>O Systems Manager permite que as equipes de TI <span class="highlight">economizem tempo
+            e trabalhem de forma mais organizada</span>.</p>
+          <p>Em vez de acessar cada servidor individualmente para realizar uma configuração ou
+            atualização, tarefas podem ser executadas de maneira centralizada e automatizada —
+            algo ainda mais importante em empresas com muitos servidores.</p>
+        </div>
+        <div class="org-diagram">
+          <div class="org-root mono">GERENCIAMENTO CENTRAL</div>
+          <div class="org-branches">
+            <div class="org-leaf">Configuração<span class="tag">tarefa</span></div>
+            <div class="org-leaf">Automação<span class="tag">tarefa</span></div>
+            <div class="org-leaf">Monitoramento<span class="tag">tarefa</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="mercado">
+    <div class="wrap plain">
+      <div class="section-head">
+        <span class="eyebrow">Aceitação no mercado</span>
+        <h2>Parte do ecossistema AWS</h2>
+      </div>
+      <p>O AWS Systems Manager faz parte do conjunto de serviços da AWS e é utilizado em
+        ambientes que precisam de <strong>gerenciamento e automação de infraestrutura</strong>.</p>
+      <p>Sua integração com outros serviços da AWS facilita a criação de ambientes mais
+        organizados, seguros e automatizados.</p>
+    </div>
+  </section>
+
+  <section class="conclusion">
+    <div class="wrap">
+      <div class="conclusion-panel">
+        <span class="eyebrow" style="justify-content:center;">Conclusão</span>
+        <h2>Gerenciar sem tocar em cada servidor.</h2>
+        <p>O AWS Systems Manager facilita o trabalho das equipes de TI no gerenciamento de
+          servidores e recursos. Com automação, monitoramento e gerenciamento remoto, ele
+          ajuda a empresa a manter sua infraestrutura organizada e sob controle.</p>
+        <div class="conclusion-tags">
+          <span>Gerenciar</span>
+          <span>Automatizar</span>
+          <span>Organizar</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  AWS SYSTEMS MANAGER · PAINEL INFORMATIVO
+  <div class="footer-credit">Professor: Allan Vidal &nbsp;·&nbsp; Aluno: Flavio G Dias</div>
+</footer>
+
+</body>
+</html>

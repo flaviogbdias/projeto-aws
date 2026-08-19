@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AWS Well-Architected Tool — Ambientes de Nuvem Mais Seguros e Eficientes</title>
+<meta name="author" content="Flavio G Dias">
+<meta name="description" content="Trabalho acadêmico sobre AWS Well-Architected Tool — Professor: Allan Vidal — Aluno: Flavio G Dias">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+<header>
+  <nav>
+    <div class="logo"><span class="dot"></span> Well-Architected</div>
+    <ul>
+      <li><a href="#como-funciona">Como funciona</a></li>
+      <li><a href="#recursos">Pilares</a></li>
+      <li><a href="#vantagens">Vantagens</a></li>
+      <li><a href="#beneficios">Benefícios</a></li>
+    </ul>
+    <a class="back-btn" href="home.html" aria-label="Voltar para a página inicial">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      Voltar
+    </a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">AWS · ARQUITETURA DE NUVEM</span>
+      <h1>AWS Well-Architected <span>Tool</span></h1>
+      <p class="lead">
+        Uma ferramenta da Amazon Web Services que ajuda empresas e desenvolvedores a
+        avaliar suas aplicações e infraestruturas na nuvem, usando o Well-Architected
+        Framework como base de boas práticas.
+      </p>
+      <div class="badge-row">
+        <span class="badge">Seis pilares</span>
+        <span class="badge">Boas práticas</span>
+        <span class="badge">Avaliação contínua</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Funcionamento</span>
+        <h2>Como funciona</h2>
+        <p>A ferramenta avalia a arquitetura de uma aplicação ou projeto, identifica
+          possíveis problemas e apresenta recomendações — o objetivo é ajudar a equipe
+          a entender o que pode ser melhorado.</p>
+      </div>
+
+      <div class="flow-panel">
+        <div class="flow">
+          <div class="flow-node">
+            <span class="k">01 · ENTRADA</span>
+            <span class="v">Aplicação</span>
+          </div>
+          <div class="flow-arrow pulse"></div>
+          <div class="flow-node center">
+            <span class="k">02 · AVALIAÇÃO</span>
+            <span class="v">Well-Architected Tool</span>
+          </div>
+          <div class="flow-arrow pulse"></div>
+          <div class="flow-node">
+            <span class="k">03 · SAÍDA</span>
+            <span class="v">Recomendações</span>
+          </div>
+          <div class="flow-arrow pulse"></div>
+          <div class="flow-node">
+            <span class="k">04 · RESULTADO</span>
+            <span class="v">Melhoria contínua</span>
+          </div>
+        </div>
+        <p class="flow-note">O objetivo não é apenas encontrar erros, mas ajudar a equipe
+          a entender o que pode ser melhorado na arquitetura.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="recursos">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Well-Architected Framework</span>
+        <h2>Os seis pilares</h2>
+        <p>Toda avaliação da ferramenta é organizada em torno destes seis pilares.</p>
+      </div>
+      <div class="grid-3">
+        <div class="res-card">
+          <span class="idx">PILAR 01</span>
+          <h3>Excelência operacional</h3>
+          <p>Melhorar processos e operações.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">PILAR 02</span>
+          <h3>Segurança</h3>
+          <p>Proteger sistemas, dados e recursos.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">PILAR 03</span>
+          <h3>Confiabilidade</h3>
+          <p>Garantir que o sistema continue funcionando.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">PILAR 04</span>
+          <h3>Eficiência de desempenho</h3>
+          <p>Utilizar os recursos de forma eficiente.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">PILAR 05</span>
+          <h3>Otimização de custos</h3>
+          <p>Evitar gastos desnecessários.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">PILAR 06</span>
+          <h3>Sustentabilidade</h3>
+          <p>Reduzir impactos ambientais da infraestrutura.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vantagens">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Vantagens</span>
+        <h2>O que a ferramenta ajuda a fazer</h2>
+      </div>
+      <div class="console">
+        <div class="console-header">
+          <div class="traffic"><span></span><span></span><span></span></div>
+          status — avaliação da arquitetura
+        </div>
+        <ul class="console-list">
+          <li><span class="status"></span> Identificar problemas na arquitetura.</li>
+          <li><span class="status"></span> Melhorar a segurança.</li>
+          <li><span class="status"></span> Aumentar a confiabilidade das aplicações.</li>
+          <li><span class="status"></span> Melhorar o desempenho.</li>
+          <li><span class="status"></span> Controlar custos.</li>
+          <li><span class="status"></span> Seguir boas práticas de desenvolvimento.</li>
+          <li><span class="status"></span> Planejar melhorias na infraestrutura.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="beneficios">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Benefícios para as empresas</span>
+        <h2>Corrigir antes de crescer</h2>
+      </div>
+      <div class="benefit-layout">
+        <div class="benefit-text">
+          <p>Uma das principais vantagens é permitir que a empresa avalie sua infraestrutura
+            <span class="highlight">antes que pequenos problemas se tornem grandes dificuldades</span>.</p>
+          <p>Uma aplicação pode funcionar normalmente, mas apresentar custos muito altos ou
+            configurações que representam riscos de segurança. A avaliação ajuda a identificar
+            essas situações e indicar possíveis melhorias.</p>
+        </div>
+        <div class="org-diagram">
+          <div class="org-root mono">AVALIAÇÃO CONTÍNUA</div>
+          <div class="org-branches">
+            <div class="org-leaf">Custos<span class="tag">pilar</span></div>
+            <div class="org-leaf">Segurança<span class="tag">pilar</span></div>
+            <div class="org-leaf">Desempenho<span class="tag">pilar</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="mercado">
+    <div class="wrap plain">
+      <div class="section-head">
+        <span class="eyebrow">Aceitação no mercado</span>
+        <h2>Parte do ecossistema AWS</h2>
+      </div>
+      <p>O AWS Well-Architected Tool faz parte do ecossistema AWS e é utilizado como apoio
+        para empresas que desejam <strong>desenvolver e revisar aplicações em ambientes
+        de nuvem</strong>.</p>
+      <p>A preocupação com segurança, custos, desempenho e confiabilidade tornou práticas de
+        arquitetura bem estruturadas cada vez mais importantes no mercado de computação em nuvem.</p>
+    </div>
+  </section>
+
+  <section class="conclusion">
+    <div class="wrap">
+      <div class="conclusion-panel">
+        <span class="eyebrow" style="justify-content:center;">Conclusão</span>
+        <h2>“Minha aplicação está bem preparada para funcionar na nuvem?”</h2>
+        <p>O AWS Well-Architected Tool ajuda empresas e desenvolvedores a avaliar e melhorar
+          suas aplicações na nuvem. Por meio dos seis pilares do framework, é possível
+          identificar pontos que precisam de atenção e buscar melhorias na infraestrutura.</p>
+        <div class="conclusion-tags">
+          <span>Avaliar</span>
+          <span>Melhorar</span>
+          <span>Confiar</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  AWS WELL-ARCHITECTED TOOL · PAINEL INFORMATIVO
+  <div class="footer-credit">Professor: Allan Vidal &nbsp;·&nbsp; Aluno: Flavio G Dias</div>
+</footer>
+
+</body>
+</html>

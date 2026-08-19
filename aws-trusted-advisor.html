@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AWS Trusted Advisor — Análise e Melhoria dos Recursos na Nuvem</title>
+<meta name="author" content="Flavio G Dias">
+<meta name="description" content="Trabalho acadêmico sobre AWS Trusted Advisor — Professor: Allan Vidal — Aluno: Flavio G Dias">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+<header>
+  <nav>
+    <div class="logo"><span class="dot"></span> Trusted Advisor</div>
+    <ul>
+      <li><a href="#como-funciona">Como funciona</a></li>
+      <li><a href="#recursos">Áreas</a></li>
+      <li><a href="#vantagens">Vantagens</a></li>
+      <li><a href="#beneficios">Benefícios</a></li>
+    </ul>
+    <a class="back-btn" href="home.html" aria-label="Voltar para a página inicial">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      Voltar
+    </a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">AWS · ANÁLISE E OTIMIZAÇÃO</span>
+      <h1>AWS Trusted <span>Advisor</span></h1>
+      <p class="lead">
+        Uma ferramenta da Amazon Web Services que analisa o ambiente da empresa e
+        apresenta recomendações para melhorar o uso dos recursos — funcionando como
+        um consultor da infraestrutura.
+      </p>
+      <div class="badge-row">
+        <span class="badge">Consultor de infraestrutura</span>
+        <span class="badge">Boas práticas</span>
+        <span class="badge">Redução de custos</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Funcionamento</span>
+        <h2>Como funciona</h2>
+        <p>O Trusted Advisor verifica diferentes aspectos do ambiente AWS e apresenta
+          recomendações de acordo com os recursos utilizados, ajudando a equipe a tomar
+          decisões mais eficientes.</p>
+      </div>
+
+      <div class="flow-panel">
+        <div class="flow">
+          <div class="flow-node">
+            <span class="k">01 · ANÁLISE</span>
+            <span class="v">Ambiente AWS</span>
+          </div>
+          <div class="flow-arrow pulse"></div>
+          <div class="flow-node center">
+            <span class="k">02 · CONSULTOR</span>
+            <span class="v">Trusted Advisor</span>
+          </div>
+          <div class="flow-arrow pulse"></div>
+          <div class="flow-node">
+            <span class="k">03 · SAÍDA</span>
+            <span class="v">Recomendações</span>
+          </div>
+          <div class="flow-arrow pulse"></div>
+          <div class="flow-node">
+            <span class="k">04 · AÇÃO</span>
+            <span class="v">Decisão da equipe</span>
+          </div>
+        </div>
+        <p class="flow-note">Ele pode identificar recursos pouco utilizados, configurações
+          de risco ou situações em que a empresa pode economizar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="recursos">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Cobertura da análise</span>
+        <h2>Principais áreas analisadas</h2>
+        <p>Cinco frentes orientam as recomendações apresentadas pela ferramenta.</p>
+      </div>
+      <div class="grid-3">
+        <div class="res-card">
+          <span class="idx">CUSTOS</span>
+          <h3>Otimização de custos</h3>
+          <p>Identifica oportunidades para reduzir gastos.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">SEGURANÇA</span>
+          <h3>Segurança</h3>
+          <p>Aponta configurações que precisam de atenção.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">DESEMPENHO</span>
+          <h3>Desempenho</h3>
+          <p>Verifica oportunidades de melhoria no funcionamento.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">TOLERÂNCIA A FALHAS</span>
+          <h3>Resiliência</h3>
+          <p>Ajuda a identificar possíveis pontos de risco.</p>
+        </div>
+        <div class="res-card">
+          <span class="idx">LIMITES</span>
+          <h3>Limites de serviço</h3>
+          <p>Acompanha o uso de determinados limites da AWS.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vantagens">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Vantagens</span>
+        <h2>O que o Trusted Advisor ajuda a fazer</h2>
+      </div>
+      <div class="console">
+        <div class="console-header">
+          <div class="traffic"><span></span><span></span><span></span></div>
+          status — recomendações do ambiente
+        </div>
+        <ul class="console-list">
+          <li><span class="status"></span> Identificação de possíveis problemas.</li>
+          <li><span class="status"></span> Melhoria da segurança.</li>
+          <li><span class="status"></span> Possibilidade de reduzir custos.</li>
+          <li><span class="status"></span> Melhor aproveitamento dos recursos.</li>
+          <li><span class="status"></span> Apoio na tomada de decisões.</li>
+          <li><span class="status"></span> Maior organização da infraestrutura.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="beneficios">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Benefícios para as empresas</span>
+        <h2>Usar melhor o que já se tem</h2>
+      </div>
+      <div class="benefit-layout">
+        <div class="benefit-text">
+          <p>O principal benefício do Trusted Advisor é ajudar a empresa a
+            <span class="highlight">utilizar melhor os recursos que já possui</span>.</p>
+          <p>Uma empresa pode manter servidores na AWS pouco utilizados. O Trusted Advisor
+            ajuda a identificar essas situações, permitindo que a equipe avalie se é
+            necessário manter, alterar ou otimizar esses recursos.</p>
+        </div>
+        <div class="org-diagram">
+          <div class="org-root mono">ANÁLISE DE RECURSOS</div>
+          <div class="org-branches">
+            <div class="org-leaf">Custos<span class="tag">área</span></div>
+            <div class="org-leaf">Segurança<span class="tag">área</span></div>
+            <div class="org-leaf">Uso<span class="tag">área</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="mercado">
+    <div class="wrap plain">
+      <div class="section-head">
+        <span class="eyebrow">Aceitação no mercado</span>
+        <h2>Parte do ecossistema AWS</h2>
+      </div>
+      <p>O AWS Trusted Advisor faz parte do ecossistema AWS e é utilizado como apoio na
+        administração de ambientes de computação em nuvem.</p>
+      <p>Sua importância está principalmente na necessidade das empresas de
+        <strong>controlar custos, melhorar a segurança e utilizar seus recursos de
+        maneira mais eficiente</strong>.</p>
+    </div>
+  </section>
+
+  <section class="conclusion">
+    <div class="wrap">
+      <div class="conclusion-panel">
+        <span class="eyebrow" style="justify-content:center;">Conclusão</span>
+        <h2>Analisar, recomendar, otimizar.</h2>
+        <p>O AWS Trusted Advisor ajuda as empresas a identificar problemas, riscos e
+          oportunidades de melhoria em seus ambientes AWS. Com recomendações sobre custos,
+          segurança, desempenho e confiabilidade, ele funciona como um apoio constante
+          para as equipes de TI.</p>
+        <div class="conclusion-tags">
+          <span>Analisar</span>
+          <span>Recomendar</span>
+          <span>Otimizar</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  AWS TRUSTED ADVISOR · PAINEL INFORMATIVO
+  <div class="footer-credit">Professor: Allan Vidal &nbsp;·&nbsp; Aluno: Flavio G Dias</div>
+</footer>
+
+</body>
+</html>
